@@ -1,0 +1,19 @@
+# Dependencies
+node_modules
+
+# WXT
+.wxt
+.output
+
+# Build
+dist
+*.zip
+
+# Env / local
+*.local
+.env
+.env.*
+
+# Editor / OS
+.DS_Store
+Thumbs.db

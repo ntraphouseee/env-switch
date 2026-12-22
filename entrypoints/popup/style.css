@@ -1,0 +1,6 @@
+@import '../../assets/tailwind.css';
+
+body {
+  width: 360px;
+  min-height: 420px;
+}
